@@ -1,0 +1,8 @@
+# Datos (pesados; se regeneran con 00_datos)
+data/
+*/data/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env

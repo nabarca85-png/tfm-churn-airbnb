@@ -1,0 +1,8 @@
+pandas>=3.0
+scikit-learn>=1.10
+numpy
+pyarrow
+matplotlib
+seaborn
+shap
+jupyter

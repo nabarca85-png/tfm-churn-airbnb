@@ -1,0 +1,6 @@
+{
+ "a": 4.457112315419857,
+ "b": -3.0233412529172035,
+ "poblacion": "hosts activos al corte (alerta temprana), Buenos Aires, corte 2026-01-05, horizonte ~9 meses",
+ "ajustado_con": "scores fuera de pliegue del train"
+}
